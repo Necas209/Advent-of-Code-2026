@@ -1,7 +1,9 @@
-﻿var content = await File.ReadAllTextAsync("input.txt");
+﻿using Day01;
 
-var part1 = Day01.Challenges.Part1(content);
+var content = await File.ReadAllTextAsync("input.txt");
+
+var part1 = Challenges.Part1(content);
 Console.WriteLine($"Part 1: {part1}");
 
-var part2 = Day01.Challenges.Part2(content);
+var part2 = Challenges.Part2(content);
 Console.WriteLine($"Part 2: {part2}");

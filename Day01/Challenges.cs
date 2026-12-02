@@ -15,7 +15,7 @@ public static class Challenges
             ? counter.OrderBy(kvp => kvp.Value)
             : counter.OrderByDescending(kvp => kvp.Value);
 
-        return sorted.Take(3).Select(kvp => kvp.Key).Product();
+        return sorted.Take(3).Product(kvp => kvp.Key);
     }
 
     public static int Part1(string input) => ThreeCommonProduct(input, least: false);
