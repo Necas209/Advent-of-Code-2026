@@ -7,7 +7,7 @@ The solutions are written in C# 15 (.NET 11).
 To run a solution for a specific day, navigate to the repository's root and run the following command (where `XX` is the day number):
 
 ```bash
-cd src/DayXX && dotnet run && cd -
+cd DayXX && dotnet run && cd -
 ```
 
 ## Progress
