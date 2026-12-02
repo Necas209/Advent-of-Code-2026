@@ -4,4 +4,8 @@
         <PackageReference Include="TUnit" Version="1.9*" />
     </ItemGroup>
 
+    <ItemGroup>
+        <ProjectReference Include="..\Day01\Day01.csproj" />
+    </ItemGroup>
+
 </Project>
