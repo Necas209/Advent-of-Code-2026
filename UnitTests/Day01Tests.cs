@@ -30,14 +30,8 @@ public sealed class Day01Tests
         """;
 
     [Test]
-    public async ValueTask TestPart1()
-    {
-        await Assert.That(Challenges.Part1(Input)).IsEqualTo(186276);
-    }
-    
+    public async ValueTask TestPart1() => await Assert.That(Challenges.Part1(Input)).IsEqualTo(186276);
+
     [Test]
-    public async ValueTask TestPart2()
-    {
-        await Assert.That(Challenges.Part2(Input)).IsEqualTo(193050);
-    }
+    public async ValueTask TestPart2() => await Assert.That(Challenges.Part2(Input)).IsEqualTo(193050);
 }
