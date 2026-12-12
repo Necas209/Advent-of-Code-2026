@@ -1,5 +1,13 @@
 <Solution>
-  <Project Path="Day01/Day01.csproj" />
-  <Project Path="Day02/Day02.csproj" />
-  <Project Path="UnitTests/UnitTests.csproj" />
+    <Folder Name="/Solution Files/">
+        <File Path="README.md"/>
+        <File Path="LICENSE"/>
+        <File Path=".gitignore"/>
+        <File Path="global.json"/>
+        <File Path="Directory.Build.props"/>
+    </Folder>
+    <Project Path="Day01/Day01.csproj"/>
+    <Project Path="Day02/Day02.csproj"/>
+    <Project Path="Day03/Day03.csproj"/>
+    <Project Path="UnitTests/UnitTests.csproj"/>
 </Solution>
